@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500">
+<!-- Wacko Editor overlay · tap ripple and label -->
+<style>
+.c{transform-box:fill-box;transform-origin:center}
+@keyframes ping{0%{transform:scale(.6);opacity:.9}100%{transform:scale(1.8);opacity:0}}
+@keyframes pop{0%{transform:scale(0);opacity:0}60%{transform:scale(1.12);opacity:1}80%{transform:scale(.96)}100%{transform:scale(1);opacity:1}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
+.r{animation:ping 1.2s ease-out infinite}.t{animation:pop .5s cubic-bezier(.34,1.56,.64,1) both}.f{animation:bob 1.2s ease-in-out infinite}
+</style>
+<circle class="c r" style="--d:0s" cx="250" cy="220" r="70" fill="none" stroke="#fff" stroke-width="8"/>
+<circle class="c r" style="--d:.4s" cx="250" cy="220" r="70" fill="none" stroke="#fff" stroke-width="8"/>
+<circle cx="250" cy="220" r="34" fill="#fff"/>
+<g class="c t" style="--d:.2s"><rect x="110" y="350" width="280" height="90" rx="45" fill="#ffd166"/><text x="250" y="395" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="44" font-weight="900" fill="#141420" text-anchor="middle" dominant-baseline="central" >TAP HERE</text></g>
+</svg>

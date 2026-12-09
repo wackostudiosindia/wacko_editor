@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300">
+<!-- Wacko Editor overlay · avatar card with a plus -->
+<style>
+.c{transform-box:fill-box;transform-origin:center}
+@keyframes rise{0%{transform:translateY(40px);opacity:0}100%{transform:translateY(0);opacity:1}}
+@keyframes pop{0%{transform:scale(0);opacity:0}60%{transform:scale(1.12);opacity:1}80%{transform:scale(.96)}100%{transform:scale(1);opacity:1}}
+@keyframes spinIn{0%{transform:rotate(-200deg) scale(0);opacity:0}100%{transform:rotate(0) scale(1);opacity:1}}
+.card{animation:rise .5s ease-out both}.av{animation:pop .5s cubic-bezier(.34,1.56,.64,1) both}.pl{animation:spinIn .5s ease-out both}
+</style>
+<g class="card" style="--d:0s"><rect x="30" y="40" width="800" height="220" rx="40" fill="#fff"/>
+<g class="c av" style="--d:.2s"><circle cx="150" cy="150" r="80" fill="#7b6cff"/><circle cx="150" cy="128" r="30" fill="#fff"/><path d="M98 200c8-30 30-42 52-42s44 12 52 42z" fill="#fff"/></g>
+<g class="c pl" style="--d:.55s"><circle cx="212" cy="212" r="28" fill="#ff4f8b"/><path d="M212 196v32M196 212h32" stroke="#fff" stroke-width="8" stroke-linecap="round"/></g>
+<text x="270" y="125" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="58" font-weight="900" fill="#141420">FOLLOW</text>
+<text x="270" y="195" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="58" font-weight="900" fill="#ff4f8b">FOR MORE</text></g>
+</svg>

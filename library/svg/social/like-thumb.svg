@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500">
+<!-- Wacko Editor overlay · thumbs-up like with a burst -->
+<style>
+.c{transform-box:fill-box;transform-origin:center}
+@keyframes pop{0%{transform:scale(0);opacity:0}60%{transform:scale(1.12);opacity:1}80%{transform:scale(.96)}100%{transform:scale(1);opacity:1}}
+@keyframes burst{0%{transform:scale(.2);opacity:0}30%{opacity:1}100%{transform:scale(1.4);opacity:0}}
+@keyframes float{0%{transform:translateY(0);opacity:0}20%{opacity:1}100%{transform:translateY(-180px);opacity:0}}
+@keyframes press{0%,100%{transform:scale(1)}50%{transform:scale(.9)}}
+.bg{animation:pop .5s cubic-bezier(.34,1.56,.64,1) both}.th{animation:press .3s ease-in-out both}
+.fill{animation:pop .4s cubic-bezier(.34,1.56,.64,1) both}.bu{animation:burst .7s ease-out both}.up{animation:float 1.4s ease-out both}
+</style>
+<g class="c bg" style="--d:0s"><circle cx="250" cy="250" r="150" fill="#fff"/></g>
+<circle class="c fill" style="--d:.7s" cx="250" cy="250" r="150" fill="#2f80ff"/>
+<g class="c bu" style="--d:.72s" stroke="#ffd166" stroke-width="10" stroke-linecap="round"><line x1="425" y1="250" x2="465" y2="250"/><line x1="373.7436867076458" y1="373.7436867076458" x2="402.0279579551077" y2="402.0279579551077"/><line x1="250" y1="425" x2="250" y2="465"/><line x1="126.25631329235419" y1="373.7436867076458" x2="97.9720420448923" y2="402.0279579551077"/><line x1="75" y1="250.00000000000003" x2="35" y2="250.00000000000003"/><line x1="126.25631329235415" y1="126.25631329235419" x2="97.97204204489225" y2="97.9720420448923"/><line x1="249.99999999999997" y1="75" x2="249.99999999999997" y2="35"/><line x1="373.7436867076458" y1="126.25631329235415" x2="402.0279579551077" y2="97.97204204489225"/></g>
+<g class="c th" style="--d:.6s"><path d="M178 238h40v92h-40z M232 330h88c14 0 24-10 26-22l14-70c3-16-9-30-25-30h-50l8-40c3-18-8-32-22-36l-39 82z" fill="#141420"/></g>
+<g class="c th" style="--d:.6s"><path class="fill" style="--d:.7s" d="M178 238h40v92h-40z M232 330h88c14 0 24-10 26-22l14-70c3-16-9-30-25-30h-50l8-40c3-18-8-32-22-36l-39 82z" fill="#fff"/></g>
+<g class="up" style="--d:.8s"><text x="390" y="130" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="900" fill="#ffd166" text-anchor="middle" dominant-baseline="central" >+1</text></g>
+</svg>

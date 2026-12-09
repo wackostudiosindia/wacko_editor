@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<!-- Wacko Editor overlay · end screen layout: two video slots and subscribe -->
+<style>
+.c{transform-box:fill-box;transform-origin:center}
+@keyframes pop{0%{transform:scale(0);opacity:0}60%{transform:scale(1.12);opacity:1}80%{transform:scale(.96)}100%{transform:scale(1);opacity:1}}
+@keyframes rise{0%{transform:translateY(40px);opacity:0}100%{transform:translateY(0);opacity:1}}
+@keyframes ping{0%{transform:scale(.6);opacity:.9}100%{transform:scale(1.8);opacity:0}}
+.v{animation:rise .5s ease-out both}.s{animation:pop .5s cubic-bezier(.34,1.56,.64,1) both}.pg{animation:ping 1.6s ease-out infinite}
+</style>
+<g class="v" style="--d:0s"><rect x="90" y="180" width="520" height="292" rx="22" fill="#ffffff" fill-opacity=".12" stroke="#fff" stroke-width="6"/><path d="M325 285l70 41-70 41z" fill="#fff"/><text x="350" y="520" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="36" font-weight="900" fill="#fff" text-anchor="middle" dominant-baseline="central" >WATCH NEXT</text></g>
+<g class="v" style="--d:.15s"><rect x="670" y="180" width="520" height="292" rx="22" fill="#ffffff" fill-opacity=".12" stroke="#fff" stroke-width="6"/><path d="M905 285l70 41-70 41z" fill="#fff"/><text x="930" y="520" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="36" font-weight="900" fill="#fff" text-anchor="middle" dominant-baseline="central" >BEST OF</text></g>
+<g class="c s" style="--d:.4s"><circle class="c pg" style="--d:.9s" cx="640" cy="610" r="64" fill="none" stroke="#ff3b4d" stroke-width="8"/><circle cx="640" cy="610" r="64" fill="#ff3b4d"/><path d="M612 610l20 20 36-40" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="640" y="90" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="64" font-weight="900" fill="#fff" text-anchor="middle" dominant-baseline="central" stroke="#141420" stroke-width="10" paint-order="stroke">THANKS FOR WATCHING</text>
+</svg>

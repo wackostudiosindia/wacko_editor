@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="260" viewBox="0 0 640 260">
+<!-- Wacko Editor overlay · flame flickers beside the label -->
+<style>
+.c{transform-box:fill-box;transform-origin:center}
+@keyframes pop{0%{transform:scale(0);opacity:0}60%{transform:scale(1.12);opacity:1}80%{transform:scale(.96)}100%{transform:scale(1);opacity:1}}
+@keyframes flicker{0%,100%{transform:scale(1,1)}25%{transform:scale(1.06,.94)}50%{transform:scale(.95,1.07)}75%{transform:scale(1.04,.97)}}
+.p{animation:pop .5s cubic-bezier(.34,1.56,.64,1) both}.fl{transform-box:fill-box;transform-origin:50% 100%;animation:flicker .5s ease-in-out infinite}
+</style>
+<g class="c p" style="--d:0s"><rect x="20" y="60" width="600" height="140" rx="70" fill="#141420"/>
+<g class="fl" style="--d:.3s"><path d="M120 190c-44 0-64-30-58-64c5-28 28-38 26-74c26 16 46 40 42 70c10-6 14-18 14-28c16 16 28 36 24 58c-4 24-22 38-48 38z" fill="#ff7a1a"/><path d="M120 190c-20 0-30-14-27-30c3-14 14-20 14-36c14 10 22 22 20 36c6-4 8-8 9-14c8 10 12 20 10 30c-2 10-12 14-26 14z" fill="#ffd166"/></g>
+<text x="375" y="130" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="62" font-weight="900" fill="#fff" text-anchor="middle" dominant-baseline="central" >TRENDING</text></g>
+</svg>

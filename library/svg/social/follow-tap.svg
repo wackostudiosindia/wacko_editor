@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="280" viewBox="0 0 700 280">
+<!-- Wacko Editor overlay · follow button tapped to following -->
+<style>
+.c{transform-box:fill-box;transform-origin:center}
+@keyframes pop{0%{transform:scale(0);opacity:0}60%{transform:scale(1.12);opacity:1}80%{transform:scale(.96)}100%{transform:scale(1);opacity:1}}
+@keyframes fadeOut{0%{opacity:1}100%{opacity:0}}
+@keyframes fadeIn{0%{opacity:0}100%{opacity:1}}
+@keyframes press{0%,100%{transform:scale(1)}50%{transform:scale(.9)}}
+.pill{animation:pop .5s cubic-bezier(.34,1.56,.64,1) both}.press{animation:press .25s ease-in-out both}
+.a{animation:fadeOut .2s linear both}.b{animation:fadeIn .25s linear both}.cur{animation:cur 3s cubic-bezier(.3,.7,.2,1) both}
+@keyframes cur{0%{transform:translate(560px,340px);opacity:0}15%{opacity:1}37%{transform:translate(300px,140px) scale(1)}45%{transform:translate(300px,140px) scale(.82)}51%{transform:translate(300px,140px) scale(1)}100%{transform:translate(330px,180px);opacity:1}}
+.rip{transform-box:fill-box;transform-origin:center;animation:rip 3s ease-out both}
+@keyframes rip{0%,44%{transform:scale(0);opacity:0}45%{transform:scale(.3);opacity:.8}65%{transform:scale(1.6);opacity:0}100%{opacity:0}}
+</style>
+<g class="c pill" style="--d:0s"><g class="c press" style="--d:1.25s">
+<rect x="110" y="85" width="480" height="110" rx="55" fill="#2f80ff"/>
+<rect class="b" style="--d:1.3s" x="110" y="85" width="480" height="110" rx="55" fill="#e8ebf2"/>
+<g class="a" style="--d:1.3s"><text x="350" y="140" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="54" font-weight="900" fill="#fff" text-anchor="middle" dominant-baseline="central" >+ FOLLOW</text></g>
+<g class="b" style="--d:1.36s"><text x="370" y="140" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="900" fill="#141420" text-anchor="middle" dominant-baseline="central" >FOLLOWING</text><path d="M157 140l12 12 24-26" fill="none" stroke="#141420" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g></g></g>
+<circle class="rip" cx="300" cy="140" r="38" fill="none" stroke="#fff" stroke-width="6"/>
+<g class="cur"><path d="M0 0L0 46L12 35L21 54L29 50L20 32L37 32Z" fill="#fff" stroke="#141420" stroke-width="4" stroke-linejoin="round"/></g>
+</svg>

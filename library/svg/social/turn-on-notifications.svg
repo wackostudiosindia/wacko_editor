@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240">
+<!-- Wacko Editor overlay · bell rings in a pill -->
+<style>
+.c{transform-box:fill-box;transform-origin:center}
+@keyframes pop{0%{transform:scale(0);opacity:0}60%{transform:scale(1.12);opacity:1}80%{transform:scale(.96)}100%{transform:scale(1);opacity:1}}
+@keyframes ring{0%,55%,100%{transform:rotate(0)}62%{transform:rotate(18deg)}69%{transform:rotate(-15deg)}76%{transform:rotate(10deg)}83%{transform:rotate(-6deg)}90%{transform:rotate(3deg)}}
+@keyframes ping{0%{transform:scale(.6);opacity:.9}100%{transform:scale(1.8);opacity:0}}
+.p{animation:pop .5s cubic-bezier(.34,1.56,.64,1) both}.bell{transform-box:fill-box;transform-origin:50% 8%;animation:ring 1.4s ease-in-out infinite}.dot{animation:ping 1.4s ease-out infinite}
+</style>
+<g class="c p" style="--d:0s"><rect x="20" y="50" width="860" height="140" rx="70" fill="#141420"/>
+<circle cx="100" cy="120" r="52" fill="#ffd166"/><circle class="c dot" style="--d:.4s" cx="100" cy="120" r="52" fill="none" stroke="#ffd166" stroke-width="6"/>
+<g class="bell" style="--d:.4s" fill="#141420" transform="translate(100 117)"><g transform="scale(0.38)"><path d="M0 -62c-38 0-56 28-56 66c0 36-12 48-20 58h152c-8-10-20-22-20-58c0-38-18-66-56-66z"/><circle cy="-64" r="10"/><circle cy="74" r="14"/></g></g><text x="500" y="120" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="900" fill="#fff" text-anchor="middle" dominant-baseline="central" >TURN ON NOTIFICATIONS</text></g>
+</svg>

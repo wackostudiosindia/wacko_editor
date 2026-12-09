@@ -1,0 +1,33 @@
+# Runtime user data — recreated automatically
+project.json
+live.json
+media/*
+!media/.gitkeep
+exports/*
+!exports/.gitkeep
+
+# library/sfx/ ships original, synthesized sounds (tools/make-audio.js); add your own beside them.
+
+# Local scratch / notes
+out/
+analysis/
+SUGGESTIONS.md
+
+# Misc
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# Nub
+.nub-cache/
+
+project-kesarix-backup-rev197.json
+
+projects_desktops/
+pnpm-lock.yaml
+.cursor/mcp.json
+
+# Stored projects (the open one is ./project.json) and saved project templates
+/projects/
+/library/project-templates/

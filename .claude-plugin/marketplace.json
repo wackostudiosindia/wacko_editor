@@ -1,0 +1,15 @@
+{
+  "name": "wacko-editor",
+  "owner": {
+    "url": "https://github.com/wackostudiosindia"
+  },
+  "description": "Wacko Editor — a browser video editor that AI agents can drive.",
+  "plugins": [
+    {
+      "name": "wacko-editor",
+      "source": "./",
+      "category": "media",
+      "tags": ["video", "video-editing", "captions", "ffmpeg", "mcp"]
+    }
+  ]
+}

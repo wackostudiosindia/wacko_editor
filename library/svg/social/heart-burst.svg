@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 500 500">
+<!-- Wacko Editor overlay · heart pops with floating hearts -->
+<style>
+.c{transform-box:fill-box;transform-origin:center}
+@keyframes pop{0%{transform:scale(0);opacity:0}60%{transform:scale(1.12);opacity:1}80%{transform:scale(.96)}100%{transform:scale(1);opacity:1}}
+@keyframes burst{0%{transform:scale(.2);opacity:0}30%{opacity:1}100%{transform:scale(1.4);opacity:0}}
+@keyframes float{0%{transform:translateY(0);opacity:0}20%{opacity:1}100%{transform:translateY(-180px);opacity:0}}
+.h{animation:pop .55s cubic-bezier(.34,1.56,.64,1) both}.bu{animation:burst .8s ease-out both}.f{animation:float 1.6s ease-out both}
+</style>
+<g class="c bu" style="--d:.15s"><circle cx="250" cy="250" r="170" fill="none" stroke="#ff4f8b" stroke-width="10"/></g>
+<g class="c h" style="--d:0s"><path d="M0 34C-70-8-50-74 0-38C50-74 70-8 0 34Z" transform="translate(250 262) scale(2.6)" fill="#ff4f8b"/></g>
+<g class="f" style="--d:0.3s"><path d="M0 34C-70-8-50-74 0-38C50-74 70-8 0 34Z" transform="translate(150 330) scale(0.9)" fill="#ff4f8b"/></g>
+<g class="f" style="--d:0.45s"><path d="M0 34C-70-8-50-74 0-38C50-74 70-8 0 34Z" transform="translate(340 340) scale(0.8)" fill="#ff4f8b"/></g>
+<g class="f" style="--d:0.6s"><path d="M0 34C-70-8-50-74 0-38C50-74 70-8 0 34Z" transform="translate(210 300) scale(0.6)" fill="#ff4f8b"/></g>
+<g class="f" style="--d:0.75s"><path d="M0 34C-70-8-50-74 0-38C50-74 70-8 0 34Z" transform="translate(300 310) scale(0.7)" fill="#ff4f8b"/></g>
+<g class="f" style="--d:0.9s"><path d="M0 34C-70-8-50-74 0-38C50-74 70-8 0 34Z" transform="translate(250 350) scale(0.5)" fill="#ff4f8b"/></g>
+</svg>

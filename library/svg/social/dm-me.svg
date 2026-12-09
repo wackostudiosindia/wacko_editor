@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="280" viewBox="0 0 760 280">
+<!-- Wacko Editor overlay · a paper plane flies off -->
+<style>
+.c{transform-box:fill-box;transform-origin:center}
+@keyframes pop{0%{transform:scale(0);opacity:0}60%{transform:scale(1.12);opacity:1}80%{transform:scale(.96)}100%{transform:scale(1);opacity:1}}
+@keyframes fly{0%{transform:translate(0,0) rotate(0);opacity:1}100%{transform:translate(260px,-160px) rotate(12deg);opacity:0}}
+.p{animation:pop .5s cubic-bezier(.34,1.56,.64,1) both}.pl{animation:fly 1.4s ease-in both}
+</style>
+<g class="c p" style="--d:0s"><rect x="40" y="90" width="440" height="110" rx="55" fill="#2f80ff"/><text x="260" y="145" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="900" fill="#fff" text-anchor="middle" dominant-baseline="central" >DM ME</text></g>
+<g class="pl" style="--d:.8s"><path d="M520 150l200-70-70 190-40-70z" fill="#fff"/><path d="M610 200l40-120" stroke="#2f80ff" stroke-width="6"/></g>
+</svg>

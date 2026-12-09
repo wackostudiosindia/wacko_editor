@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<!-- Wacko Editor overlay · end title with an underline and sparkles -->
+<style>
+.c{transform-box:fill-box;transform-origin:center}
+@keyframes pop{0%{transform:scale(0);opacity:0}60%{transform:scale(1.12);opacity:1}80%{transform:scale(.96)}100%{transform:scale(1);opacity:1}}
+@keyframes draw{0%{stroke-dashoffset:1}100%{stroke-dashoffset:0}}
+@keyframes spinIn{0%{transform:rotate(-200deg) scale(0);opacity:0}100%{transform:rotate(0) scale(1);opacity:1}}
+.w{animation:pop .5s cubic-bezier(.34,1.56,.64,1) both}.u{stroke-dasharray:1;animation:draw .7s ease-out both}.s{animation:spinIn .6s ease-out both}
+</style>
+<g class="c w" style="--d:0.00s"><text x="500" y="95" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="96" font-weight="900" fill="#fff" text-anchor="middle" dominant-baseline="central" stroke="#141420" stroke-width="10" paint-order="stroke">THANKS</text></g>
+<g class="c w" style="--d:0.18s"><text x="500" y="200" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="96" font-weight="900" fill="#fff" text-anchor="middle" dominant-baseline="central" stroke="#141420" stroke-width="10" paint-order="stroke">FOR</text></g>
+<g class="c w" style="--d:0.36s"><text x="500" y="305" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="96" font-weight="900" fill="#ffd166" text-anchor="middle" dominant-baseline="central" stroke="#141420" stroke-width="10" paint-order="stroke">WATCHING</text></g>
+<path class="u" style="--d:.7s" pathLength="1" d="M220 370C380 340 620 340 780 372" fill="none" stroke="#ff4f8b" stroke-width="14" stroke-linecap="round"/>
+<g class="c s" style="--d:.9s"><path d="M880 60l12 30 30 12-30 12-12 30-12-30-30-12 30-12z" fill="#ffd166"/></g>
+<g class="c s" style="--d:1.05s"><path d="M120 300l9 22 22 9-22 9-9 22-9-22-22-9 22-9z" fill="#fff"/></g>
+</svg>

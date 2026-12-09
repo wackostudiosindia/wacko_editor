@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280">
+<!-- Wacko Editor overlay · three icons pop in a row -->
+<style>
+.c{transform-box:fill-box;transform-origin:center}
+@keyframes pop{0%{transform:scale(0);opacity:0}60%{transform:scale(1.12);opacity:1}80%{transform:scale(.96)}100%{transform:scale(1);opacity:1}}
+@keyframes rise{0%{transform:translateY(40px);opacity:0}100%{transform:translateY(0);opacity:1}}
+.i{animation:pop .45s cubic-bezier(.34,1.56,.64,1) both}.l{animation:rise .4s ease-out both}
+</style>
+<g class="c i" style="--d:0.0s"><circle cx="150" cy="125" r="80" fill="#ff4f8b"/><path d="M0 34C-70-8-50-74 0-38C50-74 70-8 0 34Z" transform="translate(150 126) scale(1.1)" fill="#fff"/></g>
+<g class="l" style="--d:0.15s"><text x="150" y="245" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="40" font-weight="900" fill="#fff" text-anchor="middle" dominant-baseline="central" stroke="#141420" stroke-width="8" paint-order="stroke">LIKE</text></g>
+<g class="c i" style="--d:0.2s"><circle cx="450" cy="125" r="80" fill="#7b6cff"/><path d="M400 90h100a16 16 0 0 1 16 16v50a16 16 0 0 1-16 16h-60l-24 22v-22h-16a16 16 0 0 1-16-16v-50a16 16 0 0 1 16-16z" fill="#fff"/></g>
+<g class="l" style="--d:0.35s"><text x="450" y="245" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="40" font-weight="900" fill="#fff" text-anchor="middle" dominant-baseline="central" stroke="#141420" stroke-width="8" paint-order="stroke">COMMENT</text></g>
+<g class="c i" style="--d:0.4s"><circle cx="750" cy="125" r="80" fill="#22c55e"/><path d="M712 160c0-40 22-56 52-56v-22l34 34-34 34v-22c-24 0-38 8-52 32z" fill="#fff"/></g>
+<g class="l" style="--d:0.55s"><text x="750" y="245" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="40" font-weight="900" fill="#fff" text-anchor="middle" dominant-baseline="central" stroke="#141420" stroke-width="8" paint-order="stroke">SHARE</text></g>
+</svg>

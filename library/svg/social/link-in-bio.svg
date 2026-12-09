@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="360" viewBox="0 0 700 360">
+<!-- Wacko Editor overlay · link pill with a bouncing arrow -->
+<style>
+.c{transform-box:fill-box;transform-origin:center}
+@keyframes pop{0%{transform:scale(0);opacity:0}60%{transform:scale(1.12);opacity:1}80%{transform:scale(.96)}100%{transform:scale(1);opacity:1}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
+.p{animation:pop .5s cubic-bezier(.34,1.56,.64,1) both}.ar{animation:bob 1s ease-in-out infinite}
+</style>
+<g class="ar" style="--d:.5s"><path d="M350 30l50 60h-32v50h-36v-50h-32z" fill="#ffd166"/></g>
+<g class="c p" style="--d:0s"><rect x="80" y="170" width="540" height="120" rx="60" fill="#fff"/>
+<g fill="none" stroke="#7b6cff" stroke-width="12" stroke-linecap="round"><rect x="132" y="212" width="54" height="36" rx="18" transform="rotate(-35 159 230)"/><rect x="168" y="212" width="54" height="36" rx="18" transform="rotate(-35 195 230)"/></g>
+<text x="400" y="230" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="56" font-weight="900" fill="#141420" text-anchor="middle" dominant-baseline="central" >LINK IN BIO</text></g>
+</svg>

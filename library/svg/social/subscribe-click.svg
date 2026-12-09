@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+<!-- Wacko Editor overlay · subscribe button, a click, then the bell rings -->
+<style>
+.c{transform-box:fill-box;transform-origin:center}
+@keyframes pop{0%{transform:scale(0);opacity:0}60%{transform:scale(1.12);opacity:1}80%{transform:scale(.96)}100%{transform:scale(1);opacity:1}}
+@keyframes fadeOut{0%{opacity:1}100%{opacity:0}}
+@keyframes fadeIn{0%{opacity:0}100%{opacity:1}}
+@keyframes press{0%,100%{transform:scale(1)}50%{transform:scale(.9)}}
+@keyframes ring{0%,55%,100%{transform:rotate(0)}62%{transform:rotate(18deg)}69%{transform:rotate(-15deg)}76%{transform:rotate(10deg)}83%{transform:rotate(-6deg)}90%{transform:rotate(3deg)}}
+@keyframes ping{0%{transform:scale(.6);opacity:.9}100%{transform:scale(1.8);opacity:0}}
+.pill{animation:pop .5s cubic-bezier(.34,1.56,.64,1) both}
+.press{animation:press .25s ease-in-out both}
+.a{animation:fadeOut .2s linear both}.b{animation:fadeIn .25s linear both}
+.bell{transform-box:fill-box;transform-origin:50% 8%;animation:ring 1.6s ease-in-out infinite}
+.dot{animation:ping 1.6s ease-out infinite}
+.cur{animation:cur 3.2s cubic-bezier(.3,.7,.2,1) both}
+@keyframes cur{0%{transform:translate(590px,350px);opacity:0}15%{opacity:1}34%{transform:translate(330px,150px) scale(1)}42%{transform:translate(330px,150px) scale(.82)}48%{transform:translate(330px,150px) scale(1)}100%{transform:translate(360px,190px);opacity:1}}
+.rip{transform-box:fill-box;transform-origin:center;animation:rip 3.2s ease-out both}
+@keyframes rip{0%,41%{transform:scale(0);opacity:0}42%{transform:scale(.3);opacity:.8}62%{transform:scale(1.6);opacity:0}100%{opacity:0}}
+</style>
+<g class="c pill" style="--d:0s"><g class="c press" style="--d:1.3s">
+<rect x="90" y="95" width="520" height="110" rx="55" fill="#ff3b4d"/>
+<rect class="b" style="--d:1.34s" x="90" y="95" width="520" height="110" rx="55" fill="#5b5f6b"/>
+<g class="a" style="--d:1.34s"><text x="350" y="150" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="54" font-weight="900" fill="#fff" text-anchor="middle" dominant-baseline="central" >SUBSCRIBE</text></g>
+<g class="b" style="--d:1.4s"><text x="375" y="150" font-family="'Arial Black','Helvetica Neue',Arial,sans-serif" font-size="50" font-weight="900" fill="#fff" text-anchor="middle" dominant-baseline="central" >SUBSCRIBED</text><path d="M145.2 150l13.200000000000001 13.200000000000001 26.400000000000002-28.6" fill="none" stroke="#fff" stroke-width="8.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g></g>
+<g class="c pill" style="--d:1.7s"><circle cx="730" cy="150" r="74" fill="#fff"/><circle class="c dot" style="--d:2.1s" cx="730" cy="150" r="74" fill="none" stroke="#fff" stroke-width="6"/>
+<g class="bell" style="--d:2.1s" fill="#141420" transform="translate(730 148)"><g transform="scale(0.55)"><path d="M0 -62c-38 0-56 28-56 66c0 36-12 48-20 58h152c-8-10-20-22-20-58c0-38-18-66-56-66z"/><circle cy="-64" r="10"/><circle cy="74" r="14"/></g></g></g>
+<circle class="rip" cx="330" cy="150" r="38" fill="none" stroke="#fff" stroke-width="6"/>
+<g class="cur"><path d="M0 0L0 46L12 35L21 54L29 50L20 32L37 32Z" fill="#fff" stroke="#141420" stroke-width="4" stroke-linejoin="round"/></g>
+</svg>
